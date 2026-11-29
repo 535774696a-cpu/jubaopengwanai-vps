@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""小小东 VPS 服务器部署工具。
+"""聚宝鹏玩ai VPS 服务器部署工具。
 
 在一台全新的 Debian / Ubuntu VPS 上以 root 运行。每个阶段都可重复执行：已完成的部分会跳过，
 失败后修好原因再跑同一个阶段即可。凭据只写入 /etc/xxd-vps/credentials.json（0600），
@@ -275,7 +275,7 @@ def cmd_init(a):
 
 
 # ---------------------------------------------------------------- base
-SSHD_DROPIN = """# 小小东 VPS：只允许密钥登录。文件名以 01 开头，保证先于云镜像自带的 50-cloud-init.conf 生效。
+SSHD_DROPIN = """# 聚宝鹏玩ai VPS：只允许密钥登录。文件名以 01 开头，保证先于云镜像自带的 50-cloud-init.conf 生效。
 PermitRootLogin prohibit-password
 PasswordAuthentication no
 KbdInteractiveAuthentication no
@@ -1380,7 +1380,7 @@ PHASES = ['base', 'cert', 'xui', 'sub', 'cliproxy', 'maint']
 
 
 def main():
-    ap = argparse.ArgumentParser(description='小小东 VPS 服务器部署工具')
+    ap = argparse.ArgumentParser(description='聚宝鹏玩ai VPS 服务器部署工具')
     sp = ap.add_subparsers(dest='cmd', required=True)
     i = sp.add_parser('init')
     i.add_argument('--ip', required=True)

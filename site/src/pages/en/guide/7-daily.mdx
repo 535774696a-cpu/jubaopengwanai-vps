@@ -32,16 +32,16 @@ Change the root password in the provider's dashboard (see [Change the root passw
 
 Every so often, or whenever something feels off, have AI check the server. Send this to the AI (replace `bwg` with your name):
 
-<Copy id="check" title="Message for the AI" code={`Please check my server with the "xiaoxiaodong VPS" setup: ssh bwg
+<Copy id="check" title="Message for the AI" code={`Please check my server with the "jubaopengwanai VPS" setup: ssh bwg
 
-Setup: https://github.com/nevertoday/xiaoxiaodong-vps
-Download the project and read the "以后的复核和维护" (later checks and maintenance) part of skills/xiaoxiaodong-vps/SKILL.md.
+Setup: https://github.com/535774696a-cpu/jubaopengwanai-vps
+Download the project and read the "以后的复核和维护" (later checks and maintenance) part of skills/jubaopengwanai-vps/SKILL.md.
 Only check first, tell me which items failed and why, and fix them only after I agree.
 Don't show passwords, subscription URLs or keys in the chat. Please reply in English.`} />
 
 Without AI, run this in the setup folder:
 
-<Copy id="check-manual" lang="bash" title="Manual health check" code={`cd xiaoxiaodong-vps/skills/xiaoxiaodong-vps
+<Copy id="check-manual" lang="bash" title="Manual health check" code={`cd jubaopengwanai-vps/skills/jubaopengwanai-vps
 git pull
 bash scripts/local/remote.sh bwg upload
 bash scripts/local/remote.sh bwg verify --full`} />

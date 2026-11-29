@@ -4,9 +4,9 @@
 
 Geschäftsreise in ein Land, in dem das Internet schwer nutzbar ist? Nutzen Sie Ihre gewohnten Websites und KI-Tools einfach weiter.
 
-<a href="https://vps.xiaoxiaodong.ai/en/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/readme/button-de-narrow-dark.svg"><source media="(max-width: 600px)" srcset="docs/readme/button-de-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/readme/button-de-dark.svg"><img src="docs/readme/button-de-light.svg" width="100%" alt="Schritt für Schritt: einrichten, dann prüfen · Jetzt lernen · vps.xiaoxiaodong.ai/en"></picture></a>
+<a href="https://535774696a-cpu.github.io/jubaopengwanai-vps/en/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/readme/button-de-narrow-dark.svg"><source media="(max-width: 600px)" srcset="docs/readme/button-de-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/readme/button-de-dark.svg"><img src="docs/readme/button-de-light.svg" width="100%" alt="Schritt für Schritt: einrichten, dann prüfen · Jetzt lernen · 535774696a-cpu.github.io/jubaopengwanai-vps/en"></picture></a>
 
-Schritt-für-Schritt-Anleitung als Website (auf Englisch und Chinesisch): <https://vps.xiaoxiaodong.ai/en/> (chinesische Version: <https://vps.xiaoxiaodong.ai>; Spiegel: <https://nevertoday.github.io/xiaoxiaodong-vps/en/>)
+Schritt-für-Schritt-Anleitung als Website (auf Englisch und Chinesisch): <https://535774696a-cpu.github.io/jubaopengwanai-vps/en/> (chinesische Version: <https://535774696a-cpu.github.io/jubaopengwanai-vps>; Spiegel: <https://535774696a-cpu.github.io/jubaopengwanai-vps/en/>)
 
 So geht's: Sie installieren Codex auf Ihrem eigenen Computer, kaufen einen Server im Ausland, lassen ihn von Codex mit diesem Projekt aus der Ferne einrichten und importieren ein Abo auf Handy und Computer. **Auf dem Server installieren Sie nichts, und Sie müssen sich dort auch nicht anmelden.** Die Verbindung gehört nur Ihnen und wird nicht mit Fremden geteilt.
 
@@ -28,7 +28,7 @@ Codex ist die KI-App von OpenAI; Sie melden sich mit einem bezahlten ChatGPT-Tar
 - **Einsteiger**: Installieren Sie die Desktop-App. Unter Windows suchen Sie im Microsoft Store nach **Codex** und installieren es; auf dem Mac laden Sie es von der [Codex-Website](https://openai.com/codex/) herunter. Öffnen und mit dem ChatGPT-Konto anmelden.
 - **Erfahrene**: Nutzen Sie [Codex](https://github.com/openai/codex) auf der Kommandozeile. Schon installiert? Führen Sie im Terminal `codex` aus und sprechen Sie einfach mit ihm.
 
-Kein ChatGPT-Tarif? Schritt 3 auf der [Anleitungs-Website](https://vps.xiaoxiaodong.ai/en/guide/3-deploy/) bietet den Weg „Type it yourself“ (alles selbst eingeben).
+Kein ChatGPT-Tarif? Schritt 3 auf der [Anleitungs-Website](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/guide/3-deploy/) bietet den Weg „Type it yourself“ (alles selbst eingeben).
 
 ### 2. Server kaufen
 
@@ -48,7 +48,7 @@ Der bisher empfohlene ~~[1-TB-Tarif](https://bandwagonhost.com/aff.php?aff=83651
 
 > Alle Links hier sind meine Empfehlungslinks. Wenn Sie darüber kaufen, erhalte ich unter Umständen eine Provision; diese Einnahmen verwende ich für wohltätige Zwecke. Preise und Verfügbarkeit laut den offiziellen Websites.
 
-Das System muss **Ubuntu 24.04** sein: Bei BandwagonHost lässt es sich bei der Bestellung nicht auswählen; installieren Sie es daher nach der Bereitstellung einmal in KiwiVM neu ([so geht’s](https://vps.xiaoxiaodong.ai/en/guide/2-buy-server/#switch-the-os-to-ubuntu)) und verwenden Sie danach das neue root-Passwort. Sobald der Server bereit ist, notieren Sie aus dem Kundenbereich drei Dinge: **Server-IP, root-Passwort (oder Schlüsseldatei) und SSH-Port**. Bei BandwagonHost notieren Sie außerdem **VEID und API Key** (Seite „API“ im linken Menü von KiwiVM, [so finden Sie sie](https://vps.xiaoxiaodong.ai/en/howto/traffic-and-ip/)), damit der Verbrauch in Ihren Apps mit dem Kundenbereich übereinstimmt.
+Das System muss **Ubuntu 24.04** sein: Bei BandwagonHost lässt es sich bei der Bestellung nicht auswählen; installieren Sie es daher nach der Bereitstellung einmal in KiwiVM neu ([so geht’s](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/guide/2-buy-server/#switch-the-os-to-ubuntu)) und verwenden Sie danach das neue root-Passwort. Sobald der Server bereit ist, notieren Sie aus dem Kundenbereich drei Dinge: **Server-IP, root-Passwort (oder Schlüsseldatei) und SSH-Port**. Bei BandwagonHost notieren Sie außerdem **VEID und API Key** (Seite „API“ im linken Menü von KiwiVM, [so finden Sie sie](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/howto/traffic-and-ip/)), damit der Verbrauch in Ihren Apps mit dem Kundenbereich übereinstimmt.
 
 Nach dem Kauf melden Sie sich nicht am Server an und installieren dort nichts – der nächste Schritt ist Sache von Codex.
 
@@ -59,9 +59,9 @@ Nach dem Kauf melden Sie sich nicht am Server an und installieren dort nichts �
 ```text
 Bitte richte meinen neuen Server nach dem Plan „XXD VPS“ ein.
 
-Plan: https://github.com/nevertoday/xiaoxiaodong-vps
+Plan: https://github.com/535774696a-cpu/jubaopengwanai-vps
 Lade dieses Projekt zuerst auf meinen Computer und lies
-skills/xiaoxiaodong-vps/SKILL.md vollständig. Halte dich genau an die
+skills/jubaopengwanai-vps/SKILL.md vollständig. Halte dich genau an die
 Schritte und Regeln dort und nutze die Skripte des Projekts für Einrichtung
 und Prüfung. Bitte sprich mit mir auf Deutsch.
 
@@ -84,7 +84,7 @@ Wenn Benutzer und Port nicht root / 22 sind, ersetzen Sie „Standard“ durch d
 
 Dann warten Sie, bis die KI fertig ist, meist 10–20 Minuten. Zwischendurch öffnet sich auf Ihrem Computer einmal ein Passwortfenster; geben Sie dort das Server-Passwort ein. **Fügen Sie das Passwort nie in den Chat ein.** Nach der Einrichtung ist die Passwort-Anmeldung abgeschaltet; anmelden kann sich nur noch dieser Computer.
 
-Kann die KI das Projekt nicht herunterladen, [laden Sie das ZIP](https://github.com/nevertoday/xiaoxiaodong-vps/archive/refs/heads/main.zip) selbst herunter, entpacken Sie es und ergänzen Sie den Text um die Zeile: „Das Projekt liegt bereits hier: Ordnerpfad“.
+Kann die KI das Projekt nicht herunterladen, [laden Sie das ZIP](https://github.com/535774696a-cpu/jubaopengwanai-vps/archive/refs/heads/main.zip) selbst herunter, entpacken Sie es und ergänzen Sie den Text um die Zeile: „Das Projekt liegt bereits hier: Ordnerpfad“.
 
 Danach liegt auf Ihrem Schreibtisch die Datei `my-server-ihr-name-subscriptions-and-accounts-de.md` mit:
 
@@ -98,13 +98,13 @@ Danach liegt auf Ihrem Schreibtisch die Datei `my-server-ihr-name-subscriptions-
 Einmal im Terminal ausführen:
 
 ```bash
-git clone https://github.com/nevertoday/xiaoxiaodong-vps.git
+git clone https://github.com/535774696a-cpu/jubaopengwanai-vps.git
 mkdir -p ~/.claude/skills ~/.codex/skills
-cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.claude/skills/
-cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.codex/skills/
+cp -R jubaopengwanai-vps/skills/jubaopengwanai-vps ~/.claude/skills/
+cp -R jubaopengwanai-vps/skills/jubaopengwanai-vps ~/.codex/skills/
 ```
 
-Danach genügt es, der KI „richte meinen neuen Server mit xiaoxiaodong-vps ein“ zu sagen; die nötigen Angaben fragt sie selbst ab.
+Danach genügt es, der KI „richte meinen neuen Server mit jubaopengwanai-vps ein“ zu sagen; die nötigen Angaben fragt sie selbst ab.
 
 </details>
 
@@ -113,7 +113,7 @@ Danach genügt es, der KI „richte meinen neuen Server mit xiaoxiaodong-vps ein
 - **Computer (empfohlen: Clash Verge Rev)**: [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) installieren, die Clash-Abo-URL importieren, den Modus **Regel (Rule)** wählen und den **TUN-Modus** (virtuelle Netzwerkkarte; bei Nachfrage den Dienst installieren) einschalten. Mit nur dem System-Proxy kann WebRTC im Browser Ihre echte IP verraten – siehe die [Anleitung gegen WebRTC-Lecks](./docs/Clash-Verge-WebRTC泄露修复手册.md) (auf Chinesisch, so geschrieben, dass ein KI-Assistent sie Schritt für Schritt befolgen kann).
 - **iPhone**: die Shadowrocket-Abo-URL in Shadowrocket importieren.
 - **Router (OpenClash)**: dieselbe Clash-Abo-URL funktioniert, so nutzen alle Geräte zu Hause die Leitung. Unter Konfigurations-Abo hinzufügen (die YAML-Datei nicht hochladen, sonst fehlt die Verbrauchsanzeige und die Regeln aktualisieren sich nicht), die Online-Abo-Konvertierung ausschalten und den Meta-Kern verwenden.
-- **Sie nutzen bereits v2rayN (Windows / Mac / Linux)**: funktioniert, aber nur als Ausweichlösung. Importieren Sie die Abo-URL aus der Zeile „Shadowrocket (iPhone)“ (nicht die Clash-Zeile), wählen Sie das Routing „Festlandchina umgehen“ und schalten Sie TUN gegen WebRTC-Lecks ein. Dieses Abo enthält nur die Knoten, ohne KI-Routing und WeChat-Direktregeln – deshalb bleibt Clash Verge Rev die Empfehlung am Computer. Siehe [v2rayN-Anleitung](https://vps.xiaoxiaodong.ai/en/howto/v2rayn/) (Englisch).
+- **Sie nutzen bereits v2rayN (Windows / Mac / Linux)**: funktioniert, aber nur als Ausweichlösung. Importieren Sie die Abo-URL aus der Zeile „Shadowrocket (iPhone)“ (nicht die Clash-Zeile), wählen Sie das Routing „Festlandchina umgehen“ und schalten Sie TUN gegen WebRTC-Lecks ein. Dieses Abo enthält nur die Knoten, ohne KI-Routing und WeChat-Direktregeln – deshalb bleibt Clash Verge Rev die Empfehlung am Computer. Siehe [v2rayN-Anleitung](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/howto/v2rayn/) (Englisch).
 
 Öffnen Sie dann <https://ip.net.coffee/claude/>. Wird die IP Ihres Servers angezeigt, sind Sie verbunden.
 
@@ -131,20 +131,19 @@ Senden Sie der KI diesen Text (ersetzen Sie `bwg` durch Ihren Namen):
 ```text
 Bitte prüfe meinen Server nach dem Plan „XXD VPS“: ssh bwg
 
-Plan: https://github.com/nevertoday/xiaoxiaodong-vps
+Plan: https://github.com/535774696a-cpu/jubaopengwanai-vps
 Lade das Projekt herunter und lies den Teil „以后的复核和维护“ (spätere
-Prüfung und Wartung) in skills/xiaoxiaodong-vps/SKILL.md.
+Prüfung und Wartung) in skills/jubaopengwanai-vps/SKILL.md.
 Prüfe zuerst nur, sag mir, was fehlgeschlagen ist und warum, und repariere erst, wenn ich zustimme.
 Zeige keine Passwörter, Abo-URLs oder Schlüssel im Chat. Bitte sprich mit mir auf Deutsch.
 ```
 
-Die ausführliche Dokumentation ([Fehlerbehebung](./skills/xiaoxiaodong-vps/references/troubleshooting.md), [Aufbau im Detail](./skills/xiaoxiaodong-vps/references/design.md)) gibt es derzeit nur auf Chinesisch; Ihre KI kann sie für Sie lesen.
+Die ausführliche Dokumentation ([Fehlerbehebung](./skills/jubaopengwanai-vps/references/troubleshooting.md), [Aufbau im Detail](./skills/jubaopengwanai-vps/references/design.md)) gibt es derzeit nur auf Chinesisch; Ihre KI kann sie für Sie lesen.
 
 ## Feedback und Vorschläge
 
-Sie haben einen Vorschlag, oder etwas ist unklar bzw. funktioniert nicht wie beschrieben? [Eröffnen Sie ein Issue auf GitHub](https://github.com/nevertoday/xiaoxiaodong-vps/issues), [schreiben Sie mir auf X](https://x.com/xiaoxiaodong) (@xiaoxiaodong) oder fügen Sie mich auf WeChat hinzu (Xiaoxiaodong, 小小东). Ich nehme es in die Anleitung auf.
+Sie haben einen Vorschlag, oder etwas ist unklar bzw. funktioniert nicht wie beschrieben? [Eröffnen Sie ein Issue auf GitHub](https://github.com/535774696a-cpu/jubaopengwanai-vps/issues). Ich nehme es in die Anleitung auf.
 
-<img src="https://vip.xiaoxiaodong.ai/site-assets/wechat-qr.png" width="160" alt="WeChat-QR-Code von Xiaoxiaodong">
 
 ## Datenschutz
 

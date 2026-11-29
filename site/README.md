@@ -1,7 +1,7 @@
-# 小小东 VPS 教程站
+# 聚宝鹏玩ai VPS 教程站
 
-把 xiaoxiaodong-vps 方案讲给第一次接触的人：主线教程（按顺序 0–7 步）、How-to（具体怎么做）、Wiki（这是什么）、常见问题。
-线上：<https://vps.xiaoxiaodong.ai>（Cloudflare）；备用：<https://nevertoday.github.io/xiaoxiaodong-vps/>（GitHub Pages）。界面用 [xxd-ui-kit](https://github.com/nevertoday/xxd-ui-kit)（MIT）。
+把 jubaopengwanai-vps 方案讲给第一次接触的人：主线教程（按顺序 0–7 步）、How-to（具体怎么做）、Wiki（这是什么）、常见问题。
+线上：<https://535774696a-cpu.github.io/jubaopengwanai-vps>（Cloudflare）；备用：<https://535774696a-cpu.github.io/jubaopengwanai-vps/>（GitHub Pages）。界面用 [xxd-ui-kit](https://github.com/535774696a-cpu/xxd-ui-kit)（MIT）。
 
 ```bash
 cd site
@@ -39,7 +39,7 @@ npm run build      # 输出到 dist/
 ## 部署
 
 - 主站：`npm run release`（构建后 `wrangler deploy`，需要先 `npx wrangler login`），配置在 `wrangler.jsonc`。
-- 备用：推送到 main 且改了 `site/` 时，`.github/workflows/site-pages.yml` 自动构建到 GitHub Pages（子路径 `/xiaoxiaodong-vps/`；组件里的链接用 `link()`，正文里手写的 `/xxx` 链接由 `scripts/base-links.mjs` 在构建后补前缀）。
+- 备用：推送到 main 且改了 `site/` 时，`.github/workflows/site-pages.yml` 自动构建到 GitHub Pages（子路径 `/jubaopengwanai-vps/`；组件里的链接用 `link()`，正文里手写的 `/xxx` 链接由 `scripts/base-links.mjs` 在构建后补前缀）。
 
 ## 新手实测
 

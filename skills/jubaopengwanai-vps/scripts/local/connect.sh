@@ -62,7 +62,7 @@ ask_password_dialog() {
     # 取消时 osascript 返回非零；末尾的换行去掉
     local out
     out=$(osascript -e 'on run argv' \
-      -e 'text returned of (display dialog (item 1 of argv) default answer "" with hidden answer with title "小小东 VPS" buttons {"取消", "确定"} default button "确定" cancel button "取消" giving up after (item 2 of argv as integer))' \
+      -e 'text returned of (display dialog (item 1 of argv) default answer "" with hidden answer with title "聚宝鹏玩ai VPS" buttons {"取消", "确定"} default button "确定" cancel button "取消" giving up after (item 2 of argv as integer))' \
       -e 'end run' "$msg" "${XXD_PW_TIMEOUT:-600}" 2>/dev/null) || return 1
     [ -n "$out" ] || return 1
     printf '%s' "$out"
@@ -71,7 +71,7 @@ ask_password_dialog() {
     WSLENV="${WSLENV:+$WSLENV:}XXD_MSG" XXD_MSG="$msg" powershell.exe -NoProfile -STA -Command '
       Add-Type -AssemblyName System.Windows.Forms
       [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
-      $f = New-Object Windows.Forms.Form -Property @{ Text = "小小东 VPS"; Width = 420; Height = 170; StartPosition = "CenterScreen"; TopMost = $true; FormBorderStyle = "FixedDialog"; MaximizeBox = $false; MinimizeBox = $false }
+      $f = New-Object Windows.Forms.Form -Property @{ Text = "聚宝鹏玩ai VPS"; Width = 420; Height = 170; StartPosition = "CenterScreen"; TopMost = $true; FormBorderStyle = "FixedDialog"; MaximizeBox = $false; MinimizeBox = $false }
       $l = New-Object Windows.Forms.Label -Property @{ Text = $env:XXD_MSG; Left = 12; Top = 12; Width = 380; Height = 34 }
       $t = New-Object Windows.Forms.TextBox -Property @{ Left = 12; Top = 50; Width = 380; UseSystemPasswordChar = $true }
       $ok = New-Object Windows.Forms.Button -Property @{ Text = "确定"; Left = 236; Top = 84; Width = 75; DialogResult = "OK" }
@@ -80,7 +80,7 @@ ask_password_dialog() {
       if ($f.ShowDialog() -ne "OK" -or $t.Text -eq "") { exit 1 }
       [Console]::Out.Write($t.Text)' 2>/dev/null
   elif command -v zenity >/dev/null 2>&1; then
-    local out; out=$(zenity --password --title="小小东 VPS" 2>/dev/null) || return 1
+    local out; out=$(zenity --password --title="聚宝鹏玩ai VPS" 2>/dev/null) || return 1
     [ -n "$out" ] || return 1
     printf '%s' "$out"
   else
@@ -159,7 +159,7 @@ if [ "$ALREADY" = 0 ]; then
   cp "$CONFIG" "$CONFIG.bak-xxd-$(date +%Y%m%d%H%M%S)"
   rel="~${IDFILE#"$HOME"}"
   {
-    printf '# 小小东 VPS：%s\nHost %s\n  HostName %s\n  User %s\n  Port %s\n  IdentityFile %s\n  IdentitiesOnly yes\n  ServerAliveInterval 30\n  ServerAliveCountMax 3\n\n' \
+    printf '# 聚宝鹏玩ai VPS：%s\nHost %s\n  HostName %s\n  User %s\n  Port %s\n  IdentityFile %s\n  IdentitiesOnly yes\n  ServerAliveInterval 30\n  ServerAliveCountMax 3\n\n' \
       "$ALIAS" "$ALIAS" "$HOST" "$USER_NAME" "$PORT" "$rel"
     cat "$CONFIG"
   } > "$TMP/config"

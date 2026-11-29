@@ -1,5 +1,5 @@
 # 教程站的备用地址：推送到 main 且改动了 site/ 时，构建并发布到 GitHub Pages
-# 主站 https://vps.xiaoxiaodong.ai 由维护者在本机 `cd site && npm run release` 部署到 Cloudflare
+# 主站 https://535774696a-cpu.github.io/jubaopengwanai-vps 由维护者在本机 `cd site && npm run release` 部署到 Cloudflare
 name: site (GitHub Pages)
 
 on:
@@ -34,7 +34,7 @@ jobs:
       - run: npm run build
         env:
           SITE_URL: https://535774696a-cpu.github.io
-          BASE_PATH: /xiaoxiaodong-vps/
+          BASE_PATH: /jubaopengwanai-vps/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist

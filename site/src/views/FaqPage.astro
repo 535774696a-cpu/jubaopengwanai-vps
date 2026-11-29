@@ -9,7 +9,7 @@ import { inline } from "../lib/md.js";
 const en = langOf(Astro.url.pathname) === "en";
 const groups = en ? FAQ_EN : FAQ;
 const headings = groups.map((g) => ({ slug: g.id, text: g.title, depth: 2 }));
-const ISSUES = "https://github.com/nevertoday/xiaoxiaodong-vps/issues";
+const ISSUES = "https://github.com/535774696a-cpu/jubaopengwanai-vps/issues";
 ---
 <Site title={en ? "FAQ" : "常见问题"} headings={headings}>
   <article class="xxd-prose">

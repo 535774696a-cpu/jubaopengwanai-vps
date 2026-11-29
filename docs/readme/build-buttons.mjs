@@ -7,11 +7,11 @@ import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const FONT = `-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans','Apple SD Gothic Neo','Malgun Gothic','Microsoft YaHei','Noto Sans CJK SC','Noto Sans Arabic','Noto Sans',Helvetica,Arial,sans-serif`;
-const EN = "vps.xiaoxiaodong.ai/en";
+const EN = "535774696a-cpu.github.io/jubaopengwanai-vps/en";
 // steps 的第 5 项（下标 VERIFY）是核验，上方挂「别跳过」标签
 const VERIFY = 4;
 export const LANGS = {
-  zh: { eyebrow: "免费图文教程 · 零基础 · 每步有截图 · 第一次约 1 小时", title: "跟着教程学，搭好还要验好", steps: ["装 Codex", "买服务器", "AI 远程配置", "导入订阅", "逐项核验", "放心用"], tag: "别跳过", cta: "开始学习", ctaSub: "从第 1 步开始", host: "vps.xiaoxiaodong.ai" },
+  zh: { eyebrow: "免费图文教程 · 零基础 · 每步有截图 · 第一次约 1 小时", title: "跟着教程学，搭好还要验好", steps: ["装 Codex", "买服务器", "AI 远程配置", "导入订阅", "逐项核验", "放心用"], tag: "别跳过", cta: "开始学习", ctaSub: "从第 1 步开始", host: "535774696a-cpu.github.io/jubaopengwanai-vps" },
   en: { eyebrow: "Free illustrated guide · For beginners · Screenshots at every step · ~1 hour", title: "Learn step by step: set up, then verify", steps: ["Get Codex", "Buy server", "AI setup", "Import", "Verify", "Use it"], tag: "Don’t skip", cta: "Start learning", ctaSub: "Begin at step 1", host: EN },
   ko: { eyebrow: "무료 그림 가이드 · 초보자 OK · 단계마다 스크린샷 · 처음엔 약 1시간", title: "따라 배우기: 설정하고, 꼭 검증까지", steps: ["Codex 설치", "서버 구매", "AI가 설정", "구독 추가", "꼼꼼히 검증", "안심 사용"], tag: "필수", cta: "배우기 시작", ctaSub: "1단계부터", host: EN },
   ja: { eyebrow: "無料の図解ガイド · 初心者OK · 全ステップに画面付き · 初回は約1時間", title: "手順どおりに学ぶ：設定して、必ず検証", steps: ["Codex導入", "サーバー購入", "AIが設定", "取り込み", "検証", "利用開始"], tag: "必須", cta: "学習を始める", ctaSub: "ステップ1から", host: EN },

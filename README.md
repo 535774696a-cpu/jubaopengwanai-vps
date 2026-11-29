@@ -1,12 +1,12 @@
-# 小小东 VPS
+# 聚宝鹏玩ai VPS
 
 **中文** · [English](./README.en.md) · [한국어](./README.ko.md) · [日本語](./README.ja.md) · [العربية](./README.ar.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Русский](./README.ru.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md)
 
 出差到上网不方便的国家，也能正常用常用的网站和 AI 工具。
 
-<a href="https://vps.xiaoxiaodong.ai/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/readme/button-zh-narrow-dark.svg"><source media="(max-width: 600px)" srcset="docs/readme/button-zh-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/readme/button-zh-dark.svg"><img src="docs/readme/button-zh-light.svg" width="100%" alt="跟着教程学，搭好还要验好 · 开始学习 · vps.xiaoxiaodong.ai"></picture></a>
+<a href="https://535774696a-cpu.github.io/jubaopengwanai-vps/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/readme/button-zh-narrow-dark.svg"><source media="(max-width: 600px)" srcset="docs/readme/button-zh-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/readme/button-zh-dark.svg"><img src="docs/readme/button-zh-light.svg" width="100%" alt="跟着教程学，搭好还要验好 · 开始学习 · 535774696a-cpu.github.io/jubaopengwanai-vps"></picture></a>
 
-**图文教程网站：<https://vps.xiaoxiaodong.ai>**（从买服务器到用上，一步一步讲；还有 How-to、名词解释和常见问题。打不开时用备用地址 <https://nevertoday.github.io/xiaoxiaodong-vps/>。英文版：<https://vps.xiaoxiaodong.ai/en/>）
+**图文教程网站：<https://535774696a-cpu.github.io/jubaopengwanai-vps/>**（从买服务器到用上，一步一步讲；还有 How-to、名词解释和常见问题。英文版：<https://535774696a-cpu.github.io/jubaopengwanai-vps/en/>）
 
 做法很简单：在自己电脑上装好 Codex，买一台海外服务器，让 Codex 按这套方案远程配好，手机和电脑导入订阅就能用。**服务器上你什么都不用装，也不用登录它。** 线路只给你自己用，不和陌生人共享。
 
@@ -28,7 +28,7 @@ Codex 是 OpenAI 出的 AI 应用，用 ChatGPT 付费账号登录。装在**你
 - **新手**：装桌面版。Windows 在「Microsoft Store」（微软商店）搜 **Codex** 安装；Mac 到 [Codex 官网](https://openai.com/codex/) 下载。打开后用 ChatGPT 账号登录。
 - **老手**：用命令行版 [Codex](https://github.com/openai/codex)。已经装好的，在终端里运行 `codex`，直接对话就行。
 
-没有 ChatGPT 账号也能做，[教程网站](https://vps.xiaoxiaodong.ai/guide/3-deploy/) 第 3 步有「自己照着敲」的路线。
+没有 ChatGPT 账号也能做，[教程网站](https://535774696a-cpu.github.io/jubaopengwanai-vps/guide/3-deploy/) 第 3 步有「自己照着敲」的路线。
 
 ### 2. 买一台服务器
 
@@ -48,7 +48,7 @@ Codex 是 OpenAI 出的 AI 应用，用 ChatGPT 付费账号登录。装在**你
 
 > 这些都是我的邀请链接，通过它们购买我可能获得佣金，这部分收入我会用于慈善相关工作。价格和库存以官网为准。
 
-系统要用 **Ubuntu 24.04**：搬瓦工下单时选不了，开通后在 KiwiVM 后台重装一次（[怎么换](https://vps.xiaoxiaodong.ai/guide/2-buy-server/#把系统换成-ubuntu)），重装后用新的 root 密码。然后在后台记下三样东西：**服务器 IP、root 密码（或密钥文件）、SSH 端口**。搬瓦工再记下 **VEID 和 API Key**（在 KiwiVM 左侧菜单的「API」页，[怎么找](https://vps.xiaoxiaodong.ai/howto/traffic-and-ip/)），客户端显示的流量就和后台一致。
+系统要用 **Ubuntu 24.04**：搬瓦工下单时选不了，开通后在 KiwiVM 后台重装一次（[怎么换](https://535774696a-cpu.github.io/jubaopengwanai-vps/guide/2-buy-server/#把系统换成-ubuntu)），重装后用新的 root 密码。然后在后台记下三样东西：**服务器 IP、root 密码（或密钥文件）、SSH 端口**。搬瓦工再记下 **VEID 和 API Key**（在 KiwiVM 左侧菜单的「API」页，[怎么找](https://535774696a-cpu.github.io/jubaopengwanai-vps/howto/traffic-and-ip/)），客户端显示的流量就和后台一致。
 
 买完不用登录服务器，也不用在上面装任何东西，下一步交给 Codex。
 
@@ -57,10 +57,10 @@ Codex 是 OpenAI 出的 AI 应用，用 ChatGPT 付费账号登录。装在**你
 打开第 1 步装好的 Codex（其他能在电脑上执行命令的 AI 工具也行）。复制下面这段话，填好后发给它：
 
 ```text
-请按「小小东 VPS」方案配置我新买的服务器。
+请按「聚宝鹏玩ai VPS」方案配置我新买的服务器。
 
-方案地址：https://github.com/nevertoday/xiaoxiaodong-vps
-请先把这个项目下载到本机，完整阅读 skills/xiaoxiaodong-vps/SKILL.md，
+方案地址：https://github.com/535774696a-cpu/jubaopengwanai-vps
+请先把这个项目下载到本机，完整阅读 skills/jubaopengwanai-vps/SKILL.md，
 严格按里面的步骤和规则，用项目里的脚本完成部署和验收。
 如果你不能在我的电脑上执行命令，请直接告诉我，不要让我一条条手动敲命令。
 
@@ -83,7 +83,7 @@ Codex 是 OpenAI 出的 AI 应用，用 ChatGPT 付费账号登录。装在**你
 
 接下来等 AI 跑完，一般十几分钟。中间电脑上会弹出一个密码框，在里面输入一次服务器密码，**密码不要发在聊天里**。配好后服务器会关掉密码登录，以后只能从你这台电脑登录。
 
-AI 下载不了项目时，手动[下载 ZIP](https://github.com/nevertoday/xiaoxiaodong-vps/archive/refs/heads/main.zip) 解压，然后在那段话里加一句"项目已经在：文件夹路径"。
+AI 下载不了项目时，手动[下载 ZIP](https://github.com/535774696a-cpu/jubaopengwanai-vps/archive/refs/heads/main.zip) 解压，然后在那段话里加一句"项目已经在：文件夹路径"。
 
 完成后，桌面上会多一个文件 `我的服务器-你的名字-订阅和账号.md`，里面有：
 
@@ -97,13 +97,13 @@ AI 下载不了项目时，手动[下载 ZIP](https://github.com/nevertoday/xiao
 在终端执行一次：
 
 ```bash
-git clone https://github.com/nevertoday/xiaoxiaodong-vps.git
+git clone https://github.com/535774696a-cpu/jubaopengwanai-vps.git
 mkdir -p ~/.claude/skills ~/.codex/skills
-cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.claude/skills/
-cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.codex/skills/
+cp -R jubaopengwanai-vps/skills/jubaopengwanai-vps ~/.claude/skills/
+cp -R jubaopengwanai-vps/skills/jubaopengwanai-vps ~/.codex/skills/
 ```
 
-以后对 AI 说"用 xiaoxiaodong-vps 帮我配置新买的服务器"就行，它会自己问你要服务器信息。
+以后对 AI 说"用 jubaopengwanai-vps 帮我配置新买的服务器"就行，它会自己问你要服务器信息。
 
 </details>
 
@@ -112,12 +112,12 @@ cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.codex/skills/
 - **电脑（首推 Clash Verge Rev）**：安装 [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases)，导入 Clash 订阅地址，选 **规则模式**，打开 **虚拟网卡模式**（TUN，第一次会提示安装服务，按提示装上）。只开系统代理时，浏览器的 WebRTC 会暴露你的真实 IP，详见 [WebRTC 泄露修复手册](./docs/Clash-Verge-WebRTC泄露修复手册.md)（可以直接交给 AI 助手照做）。
 - **iPhone**：在 Shadowrocket 里导入 Shadowrocket 订阅地址。
 - **软路由（OpenClash）**：同一个 Clash 订阅地址就能用，家里所有设备都走这条线路。在「配置订阅」里添加地址（别上传 yaml 文件，否则看不到流量用量，规则也不会自动更新），关闭「在线订阅转换」，内核选 Meta。
-- **已经在用 v2rayN（Windows / Mac / Linux）**：也能用，但只是备选。导入「Shadowrocket（iPhone）」那一行的订阅地址（不是 Clash 那一行），路由选「绕过大陆」，打开 TUN 防 WebRTC 泄露。这个订阅只有节点，没有 AI 分流、微信直连这些规则，所以电脑上仍然首推 Clash Verge Rev。详见 [v2rayN 教程](https://vps.xiaoxiaodong.ai/howto/v2rayn/)。
+- **已经在用 v2rayN（Windows / Mac / Linux）**：也能用，但只是备选。导入「Shadowrocket（iPhone）」那一行的订阅地址（不是 Clash 那一行），路由选「绕过大陆」，打开 TUN 防 WebRTC 泄露。这个订阅只有节点，没有 AI 分流、微信直连这些规则，所以电脑上仍然首推 Clash Verge Rev。详见 [v2rayN 教程](https://535774696a-cpu.github.io/jubaopengwanai-vps/howto/v2rayn/)。
 
 导入后打开 <https://ip.net.coffee/claude/>，显示的是你服务器的 IP 就说明通了。顺便看两处：
 
 1. **先看有没有泄露**：DNS 出口不在中国，WebRTC 的 UDP 出口是你服务器的 IP（电脑上看）。
-2. **再看「Claude AI 信任评分」**：低于 70 分的话，可以发邮件给服务商（比如搬瓦工）退掉这台，重新买一台，部署好再测一次，到 70 分以上就行。邮件可以直接复制 [这几段模板](https://vps.xiaoxiaodong.ai/howto/refund-rebuy/)。
+2. **再看「Claude AI 信任评分」**：低于 70 分的话，可以发邮件给服务商（比如搬瓦工）退掉这台，重新买一台，部署好再测一次，到 70 分以上就行。邮件可以直接复制 [这几段模板](https://535774696a-cpu.github.io/jubaopengwanai-vps/howto/refund-rebuy/)。
 
 更详细的设置见 [客户端与使用建议](./docs/客户端与使用建议.md)。
 
@@ -133,21 +133,20 @@ cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.codex/skills/
 把下面这段发给 AI（`bwg` 换成你的名字）：
 
 ```text
-请按「小小东 VPS」方案检查我的服务器：ssh bwg
+请按「聚宝鹏玩ai VPS」方案检查我的服务器：ssh bwg
 
-方案地址：https://github.com/nevertoday/xiaoxiaodong-vps
-请下载项目，阅读 skills/xiaoxiaodong-vps/SKILL.md 的"以后的复核和维护"部分，
+方案地址：https://github.com/535774696a-cpu/jubaopengwanai-vps
+请下载项目，阅读 skills/jubaopengwanai-vps/SKILL.md 的"以后的复核和维护"部分，
 先只做检查，把没通过的项目和原因告诉我，我同意后再修。
 不要在聊天里显示密码、订阅地址或 Key。
 ```
 
-遇到问题先看 [常见问题](./skills/xiaoxiaodong-vps/references/troubleshooting.md)。想了解每个设计的原因，看 [方案详解](./skills/xiaoxiaodong-vps/references/design.md)。
+遇到问题先看 [常见问题](./skills/jubaopengwanai-vps/references/troubleshooting.md)。想了解每个设计的原因，看 [方案详解](./skills/jubaopengwanai-vps/references/design.md)。
 
 ## 反馈与建议
 
-对项目有建议，或者发现哪里没写清楚、照做不成功，欢迎到 [GitHub 提 Issue](https://github.com/nevertoday/xiaoxiaodong-vps/issues)，也可以[在 X 上私信我](https://x.com/xiaoxiaodong)（@xiaoxiaodong），或者加我（小小东）的微信反馈，我会补进教程。
+对项目有建议，或者发现哪里没写清楚、照做不成功，欢迎到 [GitHub 提 Issue](https://github.com/535774696a-cpu/jubaopengwanai-vps/issues)，也可以加我公众号「聚宝鹏玩ai」（回复「教程」）或客服 QQ 89523844，我会补进教程。
 
-<img src="https://vip.xiaoxiaodong.ai/site-assets/wechat-qr.png" width="160" alt="小小东的微信二维码">
 
 ## 隐私
 

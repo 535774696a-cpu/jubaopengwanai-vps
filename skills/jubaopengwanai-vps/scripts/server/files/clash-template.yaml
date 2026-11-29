@@ -1,4 +1,4 @@
-# 小小东 VPS — Clash / Mihomo 订阅模板（写入 3x-ui 的 subClashRules）
+# 聚宝鹏玩ai VPS — Clash / Mihomo 订阅模板（写入 3x-ui 的 subClashRules）
 # 部署时替换：{{SERVER_IP}} {{REALITY_NAME}} {{TLS_NAME}}
 mode: rule
 ipv6: false

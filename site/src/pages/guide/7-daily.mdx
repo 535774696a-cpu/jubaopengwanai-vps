@@ -32,16 +32,16 @@ import Copy from "../../components/Copy.astro";
 
 每隔一段时间、或者觉得不对劲时，让 AI 检查一下服务器。把下面这段发给 AI（`bwg` 换成你的名字）：
 
-<Copy id="check" title="复制给 AI 的话" code={`请按「小小东 VPS」方案检查我的服务器：ssh bwg
+<Copy id="check" title="复制给 AI 的话" code={`请按「聚宝鹏玩ai VPS」方案检查我的服务器：ssh bwg
 
-方案地址：https://github.com/nevertoday/xiaoxiaodong-vps
-请下载项目，阅读 skills/xiaoxiaodong-vps/SKILL.md 的"以后的复核和维护"部分，
+方案地址：https://github.com/535774696a-cpu/jubaopengwanai-vps
+请下载项目，阅读 skills/jubaopengwanai-vps/SKILL.md 的"以后的复核和维护"部分，
 先只做检查，把没通过的项目和原因告诉我，我同意后再修。
 不要在聊天里显示密码、订阅地址或 Key。`} />
 
 不用 AI 的话，在方案目录里运行：
 
-<Copy id="check-manual" lang="bash" title="手动体检" code={`cd xiaoxiaodong-vps/skills/xiaoxiaodong-vps
+<Copy id="check-manual" lang="bash" title="手动体检" code={`cd jubaopengwanai-vps/skills/jubaopengwanai-vps
 git pull
 bash scripts/local/remote.sh bwg upload
 bash scripts/local/remote.sh bwg verify --full`} />

@@ -1,8 +1,8 @@
 {
-  "name": "xiaoxiaodong-vps-site",
+  "name": "jubaopengwanai-vps-site",
   "private": true,
   "license": "MIT",
-  "description": "小小东 VPS 教程站：把 xiaoxiaodong-vps 方案讲给第一次接触的人。界面用 xxd-ui-kit。",
+  "description": "聚宝鹏玩ai VPS 教程站：把 jubaopengwanai-vps 方案讲给第一次接触的人。界面用 xxd-ui-kit。",
   "type": "module",
   "scripts": {
     "dev": "astro dev --port 4410",

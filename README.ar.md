@@ -6,9 +6,9 @@
 
 هل تسافر إلى بلد يصعب فيه استخدام الإنترنت؟ يمكنك الاستمرار في استخدام المواقع وأدوات الذكاء الاصطناعي التي تعتمد عليها.
 
-<a href="https://vps.xiaoxiaodong.ai/en/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/readme/button-ar-narrow-dark.svg"><source media="(max-width: 600px)" srcset="docs/readme/button-ar-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/readme/button-ar-dark.svg"><img src="docs/readme/button-ar-light.svg" width="100%" alt="تعلّم خطوة بخطوة: أعِدّ ثم تحقّق · ابدأ التعلّم · vps.xiaoxiaodong.ai/en"></picture></a>
+<a href="https://535774696a-cpu.github.io/jubaopengwanai-vps/en/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="docs/readme/button-ar-narrow-dark.svg"><source media="(max-width: 600px)" srcset="docs/readme/button-ar-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/readme/button-ar-dark.svg"><img src="docs/readme/button-ar-light.svg" width="100%" alt="تعلّم خطوة بخطوة: أعِدّ ثم تحقّق · ابدأ التعلّم · 535774696a-cpu.github.io/jubaopengwanai-vps/en"></picture></a>
 
-موقع شرح خطوة بخطوة (بالإنجليزية والصينية): <https://vps.xiaoxiaodong.ai/en/> (النسخة الصينية: <https://vps.xiaoxiaodong.ai>، نسخة احتياطية: <https://nevertoday.github.io/xiaoxiaodong-vps/en/>)
+موقع شرح خطوة بخطوة (بالإنجليزية والصينية): <https://535774696a-cpu.github.io/jubaopengwanai-vps/en/> (النسخة الصينية: <https://535774696a-cpu.github.io/jubaopengwanai-vps>، نسخة احتياطية: <https://535774696a-cpu.github.io/jubaopengwanai-vps/en/>)
 
 الفكرة بسيطة: ثبّت Codex على حاسوبك، واشترِ خادمًا خارجيًا خاصًا بك، ودع Codex يجهّزه عن بُعد وفق هذا المشروع، ثم استورد الاشتراك على هاتفك وحاسوبك. **لن تثبّت أي شيء على الخادم، ولن تحتاج إلى الدخول إليه.** الاتصال لك وحدك، ولا تشاركه مع غرباء.
 
@@ -30,7 +30,7 @@ Codex تطبيق ذكاء اصطناعي من OpenAI، تسجّل الدخول �
 - **للمبتدئين**: ثبّت تطبيق سطح المكتب. على Windows ابحث عن **Codex** في Microsoft Store وثبّته، وعلى Mac نزّله من [موقع Codex](https://openai.com/codex/). افتحه وسجّل الدخول بحساب ChatGPT.
 - **لأصحاب الخبرة**: استخدم [Codex](https://github.com/openai/codex) من سطر الأوامر. إن كان مثبّتًا لديك، فشغّل `codex` في الطرفية وتحدّث معه مباشرة.
 
-ليس لديك اشتراك ChatGPT؟ في الخطوة 3 من [موقع الشرح](https://vps.xiaoxiaodong.ai/en/guide/3-deploy/) طريقة "Type it yourself" (تكتب فيها الأوامر بنفسك).
+ليس لديك اشتراك ChatGPT؟ في الخطوة 3 من [موقع الشرح](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/guide/3-deploy/) طريقة "Type it yourself" (تكتب فيها الأوامر بنفسك).
 
 ### 2. اشترِ خادمًا
 
@@ -50,7 +50,7 @@ Codex تطبيق ذكاء اصطناعي من OpenAI، تسجّل الدخول �
 
 > كل هذه الروابط روابط إحالة خاصة بي. قد أحصل على عمولة إذا اشتريت عبرها، وسأخصص هذا الدخل للأعمال الخيرية. الأسعار والتوفر حسب الموقع الرسمي.
 
-يجب أن يكون النظام **Ubuntu 24.04**: لا يتيح BandwagonHost اختياره عند الطلب، لذا أعد تثبيته مرة واحدة من KiwiVM بعد تفعيل الخادم ([الطريقة](https://vps.xiaoxiaodong.ai/en/guide/2-buy-server/#switch-the-os-to-ubuntu))، ثم استخدم كلمة مرور root الجديدة. بعد تفعيل الخادم دوّن من لوحة التحكم ثلاثة أشياء: **عنوان IP للخادم، وكلمة مرور root (أو ملف المفتاح)، ومنفذ SSH**. وإن كان خادمك من BandwagonHost فدوّن أيضًا **VEID و API Key** (صفحة «API» في القائمة اليسرى في KiwiVM، [طريقة العثور عليهما](https://vps.xiaoxiaodong.ai/en/howto/traffic-and-ip/))، لتتطابق أرقام البيانات في التطبيقات مع لوحة التحكم.
+يجب أن يكون النظام **Ubuntu 24.04**: لا يتيح BandwagonHost اختياره عند الطلب، لذا أعد تثبيته مرة واحدة من KiwiVM بعد تفعيل الخادم ([الطريقة](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/guide/2-buy-server/#switch-the-os-to-ubuntu))، ثم استخدم كلمة مرور root الجديدة. بعد تفعيل الخادم دوّن من لوحة التحكم ثلاثة أشياء: **عنوان IP للخادم، وكلمة مرور root (أو ملف المفتاح)، ومنفذ SSH**. وإن كان خادمك من BandwagonHost فدوّن أيضًا **VEID و API Key** (صفحة «API» في القائمة اليسرى في KiwiVM، [طريقة العثور عليهما](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/howto/traffic-and-ip/))، لتتطابق أرقام البيانات في التطبيقات مع لوحة التحكم.
 
 بعد الشراء لا تحتاج إلى الدخول إلى الخادم ولا إلى تثبيت أي شيء عليه؛ الخطوة التالية مهمة Codex.
 
@@ -61,9 +61,9 @@ Codex تطبيق ذكاء اصطناعي من OpenAI، تسجّل الدخول �
 ```text
 من فضلك جهّز خادمي الجديد وفق خطة "XXD VPS".
 
-الخطة: https://github.com/nevertoday/xiaoxiaodong-vps
+الخطة: https://github.com/535774696a-cpu/jubaopengwanai-vps
 نزّل هذا المشروع إلى حاسوبي أولًا، واقرأ الملف
-skills/xiaoxiaodong-vps/SKILL.md كاملًا، واتبع خطواته وقواعده بدقة،
+skills/jubaopengwanai-vps/SKILL.md كاملًا، واتبع خطواته وقواعده بدقة،
 واستخدم سكربتات المشروع للإعداد والتحقق. تحدّث معي بالعربية من فضلك.
 
 خادمي:
@@ -85,7 +85,7 @@ skills/xiaoxiaodong-vps/SKILL.md كاملًا، واتبع خطواته وقوا
 
 ثم انتظر حتى ينتهي الذكاء الاصطناعي، عادةً من 10 إلى 20 دقيقة. ستظهر على حاسوبك مرة واحدة نافذة لإدخال كلمة المرور، فاكتب فيها كلمة مرور الخادم. **لا تلصق كلمة المرور في المحادثة أبدًا.** بعد انتهاء الإعداد يُعطَّل الدخول بكلمة المرور، ولا يمكن الدخول إلا من هذا الحاسوب.
 
-إذا لم يستطع الذكاء الاصطناعي تنزيل المشروع، [فنزّل ملف ZIP](https://github.com/nevertoday/xiaoxiaodong-vps/archive/refs/heads/main.zip) بنفسك وفك ضغطه، وأضف إلى النص أعلاه سطرًا: "المشروع موجود هنا: مسار المجلد".
+إذا لم يستطع الذكاء الاصطناعي تنزيل المشروع، [فنزّل ملف ZIP](https://github.com/535774696a-cpu/jubaopengwanai-vps/archive/refs/heads/main.zip) بنفسك وفك ضغطه، وأضف إلى النص أعلاه سطرًا: "المشروع موجود هنا: مسار المجلد".
 
 عند الانتهاء يظهر على سطح المكتب ملف باسم `my-server-الاسم-subscriptions-and-accounts-ar.md` يحتوي على:
 
@@ -101,13 +101,13 @@ skills/xiaoxiaodong-vps/SKILL.md كاملًا، واتبع خطواته وقوا
 <p dir="rtl">نفّذ مرة واحدة في الطرفية:</p>
 
 ```bash
-git clone https://github.com/nevertoday/xiaoxiaodong-vps.git
+git clone https://github.com/535774696a-cpu/jubaopengwanai-vps.git
 mkdir -p ~/.claude/skills ~/.codex/skills
-cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.claude/skills/
-cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.codex/skills/
+cp -R jubaopengwanai-vps/skills/jubaopengwanai-vps ~/.claude/skills/
+cp -R jubaopengwanai-vps/skills/jubaopengwanai-vps ~/.codex/skills/
 ```
 
-<p dir="rtl">بعدها يكفي أن تقول للذكاء الاصطناعي "استخدم xiaoxiaodong-vps لتجهيز خادمي الجديد"، وسيسألك هو عن بيانات الخادم.</p>
+<p dir="rtl">بعدها يكفي أن تقول للذكاء الاصطناعي "استخدم jubaopengwanai-vps لتجهيز خادمي الجديد"، وسيسألك هو عن بيانات الخادم.</p>
 
 </details>
 
@@ -118,7 +118,7 @@ cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.codex/skills/
 - **الحاسوب (ننصح بـ Clash Verge Rev)**: ثبّت [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases)، واستورد رابط اشتراك Clash، واختر وضع **القواعد (Rule)**، وفعّل **وضع TUN** (بطاقة الشبكة الافتراضية؛ ثبّت الخدمة عند الطلب). مع بروكسي النظام وحده قد يكشف WebRTC في المتصفح عنوان IP الحقيقي، راجع [دليل إصلاح تسرّب WebRTC](./docs/Clash-Verge-WebRTC泄露修复手册.md) (بالصينية، مكتوب بحيث يستطيع مساعد ذكاء اصطناعي اتباعه خطوة بخطوة).
 - **الآيفون**: استورد رابط اشتراك Shadowrocket في تطبيق Shadowrocket.
 - **الراوتر (OpenClash)**: يعمل رابط اشتراك Clash نفسه، فتمرّ كل أجهزة المنزل عبر الخط. أضِفه من «اشتراك الإعداد» (لا ترفع ملف YAML، وإلا فلن يظهر استهلاك البيانات ولن تتحدّث القواعد تلقائيًا)، وأوقِف «التحويل عبر الإنترنت»، واختر نواة Meta.
-- **إذا كنت تستخدم v2rayN أصلًا (Windows / Mac / Linux)**: يعمل، لكن كبديل فقط. استورد رابط الاشتراك من سطر «Shadowrocket (iPhone)» (وليس سطر Clash)، واختر توجيه «تجاوز البر الرئيسي للصين»، وفعّل وضع TUN لمنع تسرّب WebRTC. هذا الاشتراك يحتوي على العُقد فقط، بلا قواعد توجيه الذكاء الاصطناعي ولا الاتصال المباشر لـ WeChat، لذلك يبقى Clash Verge Rev هو الخيار الموصى به على الحاسوب. راجع [دليل v2rayN](https://vps.xiaoxiaodong.ai/en/howto/v2rayn/) (بالإنجليزية).
+- **إذا كنت تستخدم v2rayN أصلًا (Windows / Mac / Linux)**: يعمل، لكن كبديل فقط. استورد رابط الاشتراك من سطر «Shadowrocket (iPhone)» (وليس سطر Clash)، واختر توجيه «تجاوز البر الرئيسي للصين»، وفعّل وضع TUN لمنع تسرّب WebRTC. هذا الاشتراك يحتوي على العُقد فقط، بلا قواعد توجيه الذكاء الاصطناعي ولا الاتصال المباشر لـ WeChat، لذلك يبقى Clash Verge Rev هو الخيار الموصى به على الحاسوب. راجع [دليل v2rayN](https://535774696a-cpu.github.io/jubaopengwanai-vps/en/howto/v2rayn/) (بالإنجليزية).
 
 ثم افتح <https://ip.net.coffee/claude/>؛ إذا ظهر عنوان IP خادمك فأنت متصل.
 
@@ -136,20 +136,19 @@ cp -R xiaoxiaodong-vps/skills/xiaoxiaodong-vps ~/.codex/skills/
 ```text
 من فضلك افحص خادمي وفق خطة "XXD VPS": ssh bwg
 
-الخطة: https://github.com/nevertoday/xiaoxiaodong-vps
+الخطة: https://github.com/535774696a-cpu/jubaopengwanai-vps
 نزّل المشروع واقرأ قسم "以后的复核和维护" (الفحص والصيانة لاحقًا)
-في الملف skills/xiaoxiaodong-vps/SKILL.md.
+في الملف skills/jubaopengwanai-vps/SKILL.md.
 افحص فقط أولًا، وأخبرني بما فشل ولماذا، ولا تُصلح شيئًا قبل موافقتي.
 لا تعرض كلمات المرور أو روابط الاشتراك أو المفاتيح في المحادثة. تحدّث معي بالعربية.
 ```
 
-الوثائق التفصيلية ([حل المشكلات](./skills/xiaoxiaodong-vps/references/troubleshooting.md)، [شرح التصميم](./skills/xiaoxiaodong-vps/references/design.md)) متوفرة حاليًا بالصينية فقط، ويمكن للذكاء الاصطناعي قراءتها نيابة عنك.
+الوثائق التفصيلية ([حل المشكلات](./skills/jubaopengwanai-vps/references/troubleshooting.md)، [شرح التصميم](./skills/jubaopengwanai-vps/references/design.md)) متوفرة حاليًا بالصينية فقط، ويمكن للذكاء الاصطناعي قراءتها نيابة عنك.
 
 ## الملاحظات والاقتراحات
 
-لديك اقتراح، أو وجدت خطوة غير واضحة أو لا تعمل كما هو مكتوب؟ [افتح Issue على GitHub](https://github.com/nevertoday/xiaoxiaodong-vps/issues)، أو [راسلني على X](https://x.com/xiaoxiaodong) (@xiaoxiaodong)، أو أضِفني على WeChat (Xiaoxiaodong، 小小东). سأضيف ذلك إلى الدليل.
+لديك اقتراح، أو وجدت خطوة غير واضحة أو لا تعمل كما هو مكتوب؟ [افتح Issue على GitHub](https://github.com/535774696a-cpu/jubaopengwanai-vps/issues). سأضيف ذلك إلى الدليل.
 
-<img src="https://vip.xiaoxiaodong.ai/site-assets/wechat-qr.png" width="160" alt="رمز QR لحساب Xiaoxiaodong على WeChat">
 
 ## الخصوصية
 
